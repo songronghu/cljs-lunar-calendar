@@ -1,7 +1,7 @@
 {
   "expo": {
-    "name": "gemini-test",
-    "slug": "gemini-test",
+    "name": "Cljs Lunar Calendar",
+    "slug": "cljs-lunar-calendar",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
@@ -20,10 +20,16 @@
         "foregroundImage": "./assets/adaptive-icon.png",
         "backgroundColor": "#ffffff"
       },
-      "edgeToEdgeEnabled": true
+      "package": "com.lunar.calendar",
+      "jsEngine": "hermes"
     },
     "web": {
       "favicon": "./assets/favicon.png"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "67832cbc-3b29-436c-a7b8-f2d350aae445"
+      }
     }
   }
 }

@@ -1,0 +1,8 @@
+{:source-paths ["src"]
+ :dependencies [[reagent "1.3.0"]
+                [re-frame "1.4.3"]]
+ :builds {:app {:target :react-native
+                :init-fn lunar-calendar.core/init
+                :output-dir "app"
+                :compiler-options {:optimizations :simple}
+                :devtools {:after-load lunar-calendar.core/init}}}}

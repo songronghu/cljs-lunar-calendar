@@ -2,10 +2,14 @@
 
 # dependencies
 node_modules/
+.shadow-cljs/
+.clj-kondo/
+.lsp/
 
 # Expo
 .expo/
 dist/
+app/
 web-build/
 expo-env.d.ts
 
@@ -39,3 +43,8 @@ yarn-error.*
 # generated native folders
 /ios
 /android
+
+# IDEs
+.idea/
+*.iml
+.vscode/

@@ -1,20 +1,13 @@
-import { StatusBar } from 'expo-status-bar';
-import { StyleSheet, Text, View } from 'react-native';
+import './app/index.js'; // 执行 CLJS 编译产物，触发 init
+import React from 'react';
 
 export default function App() {
-  return (
-    <View style={styles.container}>
-      <Text>Open up App.js to start working on your app!</Text>
-      <StatusBar style="auto" />
-    </View>
-  );
-}
+  // 从全局对象中获取 CLJS 注册的组件
+  const Root = globalThis.LunarCalendarApp;
 
-const styles = StyleSheet.create({
-  container: {
-    flex: 1,
-    backgroundColor: '#fff',
-    alignItems: 'center',
-    justifyContent: 'center',
-  },
-});
+  if (!Root) {
+     return null; // 或者返回一个 Loading 界面
+  }
+
+   return <Root />;
+}
